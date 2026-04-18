@@ -1,6 +1,6 @@
 [← レポート一覧に戻る](https://github.com/choiizuka/reports-index)
 
-[🇺🇸 for English - Google Translate →](https://translate.google.co.jp/?hl=ja&sl=ja&tl=en&text=&op=translate)
+[🇺🇸 for English - Google Translate →](https://github-com.translate.goog/choiizuka/A-Inductive-and-Deterministic-Proof-of-the-Inevitable-Decline-of-X-Based-on-Command-Intent-Analysis/blob/main/README.md?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp)
 
 ---
 
